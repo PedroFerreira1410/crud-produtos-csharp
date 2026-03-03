@@ -32,6 +32,6 @@ dotnet run
 - Persistência em banco de dados
 - Validação de entradas do usuário
 - Interface gráfica
-- 
+  
 ## Autor
 Pedro Henrique Alvarenga Ferreira
